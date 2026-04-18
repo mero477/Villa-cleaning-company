@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cleaning.samorhazem.workers.dev/sitemap.xml
